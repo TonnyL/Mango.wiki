@@ -18,4 +18,5 @@
 	- Support more languages
 	- Support publish shots
 	- Support download shots
+	- Improve the code Kotlinicly
 	- ...
